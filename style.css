@@ -1,0 +1,42 @@
+nav a:hover{background-color: white; color: black;}
+.hero{
+    min-height: 100vh;
+    background:linear-gradient(rgb(82, 77, 77,0.3)),
+    url("image\ 1.jpg"); 
+    background-size: cover;
+    background-position: center;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+padding: 40px 20px;
+}
+.hero-content{ max-width: 1000px; color:rgb(243, 236, 239); font-size: 25px; padding-top: -20;}
+.hero-buttons{display: flex; gap: 15px; justify-content: center;flex-wrap: wrap;
+
+}
+body{
+            margin: 45px; background-color: rgb(155, 209, 209) ; 
+        }
+        p{
+            font-size: 20px;
+        }
+        ul{font-size: 20px;}
+        header{font-size: 35px; font-family: 'Times New Roman', Times, serif; background-color:rgb(201, 183, 201); 
+        }
+
+        #aleft {
+            float:left;
+        }
+
+        #aright{
+            float: aright;
+            
+        }
+    ol{font-size: 20px;}
+    h4{font-size: 20px;color:black;  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
+   h2{font-size: 50px; margin-bottom: 20px;}
+  
+   footer{
+    background-color: rgb(148, 143, 143);
+   }
